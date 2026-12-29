@@ -1,0 +1,200 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+#startScherm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#startScherm .rode-balk,
+#startScherm_dungeonNdummies .rode-balk_dungeonsNdummies,
+#startScherm_Over-ons .rode-balk_Over-ons,
+#startScherm_Activiteiten .rode-balk_Activiteiten,
+#startScherm_Agenda .rode-balk_Agenda,
+#startScherm_Mistvlakte .rode-balk_Mistvlakte {
+  width: 100%;
+  height: 20%;
+  background-color: red;
+  position: absolute;
+  top: 0%;
+  z-index: -1;
+}
+
+#startScherm h1 {
+  font-size: 175%;
+  position: absolute;
+  top: 2.225%;
+  left: 2.225%;
+}
+#startScherm h2 {
+  font-size: 175%;
+  position: absolute;
+  top: 7.05%;
+  left: 2.225%;
+}
+
+#startScherm img {
+  width: 5.5%;
+  height: auto;
+  position: absolute;
+  top: 2.5%;
+  left: 6.5%;
+}
+
+#startScherm .menu {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 4.5%;
+  transform: translateX(50%);
+}
+
+#startScherm .menu a {
+  color: black;
+  text-decoration: none;
+  font-size: 125%;
+  font-weight: bold;
+}
+
+#startScherm .menu_2 {
+  position: absolute;
+  margin-top: 25%;
+  left: 10%;
+}
+#startScherm .menu_2 a {
+  color: black;
+  text-decoration: none;
+  font-size: 175%;
+  font-weight: bold;
+}
+
+.homeLink_Activiteiten,
+.homeLink_Agenda,
+.homeLink_Mistvlakte,
+.homeLink_Over-ons,
+.homeLink_dungeonsNdummies {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 20%;
+  height: 15vh;
+  color: black;
+  text-decoration: none;
+  z-index: 10;
+}
+
+.homeLink_Activiteiten h1,
+.homeLink_Agenda h1,
+.homeLink_Mistvlakte h1,
+.homeLink_Over-ons h1,
+.homeLink_dungeonsNdummies h1 {
+  position: absolute;
+  top: 41%;
+  left: 11%;
+  font-size: 180%;
+  margin: 0;
+}
+
+.homeLink_Activiteiten h2,
+.homeLink_Agenda h2,
+.homeLink_Mistvlakte h2,
+.homeLink_Over-ons h2,
+.homeLink_dungeonsNdummies h2 {
+  position: absolute;
+  top: 76%;
+  left: 11%;
+  font-size: 180%;
+  margin: 0;
+}
+
+.homeLink_Activiteiten img,
+.homeLink_Agenda img,
+.homeLink_Mistvlakte img,
+.homeLink_Over-ons img,
+.homeLink_dungeonsNdummies img {
+  position: absolute;
+  top: 16.5%;
+  left: 32.5%;
+  width: 27.5%;
+  height: auto;
+}
+
+#Agenda .Agenda,
+#Activiteiten .Activiteiten,
+#Mistvlakte .Mistvlakte,
+#Over_ons .Over_ons,
+#dungeonsNdummies .dungeonsNdummies {
+  position: absolute;
+  top: 4%;
+  left: 45%;
+}
+
+#dungeonsNdummies .dungeonsNdummies {
+  position: absolute;
+  top: 4%;
+  left: 37.5%;
+}
+
+.aanmelden {
+  position: absolute;
+  top: 0%;
+  left: 80%;
+  width: 20%;
+  height: 15vh;
+  color: black;
+  text-decoration: none;
+  z-index: 10;
+}
+
+#aanmeldScherm {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.aanmeldform_DND {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 250px;
+}
+
+.aanmeldform_DND h1,
+.aanmeldform_DND h2 {
+  text-align: center;
+  font-size: 150%;
+}
+
+#nameInput {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#emailInput {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#aanmeldKnop {
+  position: absolute;
+  top: 75%;
+  left: 45%;
+  width: 12.5%;
+  height: 7.5%;
+  font-size: 75%;
+}
